@@ -1,0 +1,18 @@
+﻿[dotenv@17.3.1] injecting env (0) from ..\.env -- tip: ≡ƒ¢í∩╕Å auth for agents: https://vestauth.com
+[dotenv@17.3.1] injecting env (7) from .env -- tip: ΓÜÖ∩╕Å  load multiple .env files with { path: ['.env.local', '.env'] }
+≡ƒÜÇ Server running on http://localhost:5000
+node : Γ¥î Database 
+connection failed: 
+At line:1 char:1
++ node server/server.js 2>&1 
+| Out-File -Encoding utf8 
+D:\Final-year-pr ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (Γ¥î Dat  
+  abase connection failed:   
+  :String) [], RemoteExce    
+ption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 

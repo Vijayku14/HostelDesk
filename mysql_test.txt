@@ -1,0 +1,18 @@
+﻿mysql : ERROR 2003 (HY000): 
+Can't connect to MySQL 
+server on 'localhost:3307' 
+(10061)
+At line:1 char:1
++ mysql -u root -P 3307 -e 
+"SELECT 1" 2>&1 | Out-File 
+-Encoding utf8 D: ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (ERROR 2  
+  003 (HY0...t:3307' (1006   
+ 1):String) [], RemoteExc    
+eption
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
